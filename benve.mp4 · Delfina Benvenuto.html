@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>benve.mp4 · Delfina Benvenuto</title>
+<meta name="claude:search" content="Portafolio de Delfina Benvenuto (Benve), estudiante de producción audiovisual y de medios que dirige, edita, escribe guiones y produce cortometrajes. La página muestra una línea de tiempo de edición con sus roles, una grilla de trabajos, su experiencia y un contacto. Estilo de programa de edición de video, en rojo cine, azul noche y crema.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6EFE2; --surface:#EBDDC6; --ink:#2A1512; --muted:#6B5249;
+  --blue:#C8201F; --coral:#243A7A; --on-blue:#fff; --line:#DCCBB0;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;font-weight:500}
+nav a{text-decoration:none;margin-left:1.25rem}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+nav .logo{margin:0;font-family:"Bricolage Grotesque",sans-serif;font-weight:800}
+
+/* hero */
+.hero{padding:3rem 0 4rem}
+.hero h1{font-size:clamp(4.2rem,17vw,12rem);font-weight:800;letter-spacing:-.04em}
+.hero h1 span{color:var(--blue)}
+.hero p.lead{max-width:34rem;font-size:1.25rem;margin:1.5rem 0 0}
+.tl{margin-top:3rem;background:var(--surface);border-radius:14px;padding:1rem 1rem 1.25rem;position:relative;overflow:hidden}
+.tl-head{display:flex;justify-content:space-between;font-size:.9rem;color:var(--muted);margin-bottom:.75rem;font-variant-numeric:tabular-nums}
+.track{display:grid;grid-template-columns:5.5rem 1fr;align-items:center;gap:.5rem;margin-top:.4rem}
+.track b{font-size:.9rem;font-weight:600}
+.lane{position:relative;height:2.4rem;background:color-mix(in srgb,var(--ink) 6%,transparent);border-radius:6px}
+.clip{position:absolute;top:3px;bottom:3px;border:0;border-radius:5px;background:var(--blue);color:var(--on-blue);font:600 .8rem Figtree,sans-serif;text-align:left;padding:0 .6rem;cursor:pointer;white-space:nowrap;overflow:hidden}
+.clip.c2{background:var(--coral);color:var(--on-blue)}
+.clip[aria-pressed="true"]{outline:3px solid var(--ink);outline-offset:1px}
+.playhead{position:absolute;top:0;bottom:0;left:calc(1rem + 6rem);width:2px;background:var(--coral);pointer-events:none;animation:sweep 2.4s cubic-bezier(.6,.1,.3,1) 1 forwards}
+@keyframes sweep{to{left:calc(100% - 1rem)}}
+.info{margin:1rem 0 0;min-height:3.2rem;max-width:44rem}
+.info strong{font-family:"Bricolage Grotesque",sans-serif;font-size:1.15rem}
+
+section{padding:4rem 0;border-top:1px solid var(--line)}
+section h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;letter-spacing:-.02em;margin-bottom:1.75rem}
+
+/* works */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.5rem}
+.card{display:block;text-decoration:none}
+.frame{aspect-ratio:16/9;border-radius:10px;display:grid;place-items:center;position:relative;overflow:hidden;background:var(--surface)}
+.frame.f1{background:linear-gradient(135deg,var(--blue),#6E1423)}
+.frame.f2{background:linear-gradient(135deg,var(--coral),#0F1E4D)}
+.frame.f3{background:linear-gradient(135deg,#6E1423,#2A1512)}
+.frame.f4{background:linear-gradient(135deg,#243A7A,#2A1512)}
+.play{width:3.4rem;height:3.4rem;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;transition:transform .2s}
+.play::after{content:"";border-left:14px solid #15162B;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.card:hover .play{transform:scale(1.12)}
+.card h3{font-size:1.4rem;font-weight:700;margin-top:.8rem}
+.card p{margin:.25rem 0 0;color:var(--muted);font-size:.95rem}
+.note{margin-top:1.5rem;color:var(--muted);font-size:.95rem}
+
+/* about */
+.two{display:grid;grid-template-columns:1fr;gap:2rem}
+@media(min-width:800px){.two{grid-template-columns:5fr 7fr}}
+.two p{margin:0 0 1rem;max-width:36rem}
+.job{background:var(--surface);border-radius:14px;padding:1.5rem}
+.job h3{font-size:1.5rem;font-weight:700}
+.job ul{margin:.8rem 0 0;padding-left:1.1rem}
+.job li{margin:.3rem 0}
+
+/* contact */
+.contact a.big{display:inline-block;font:800 clamp(1.4rem,4.6vw,3rem)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;text-decoration:none;color:var(--blue);word-break:break-all}
+.contact a.big:hover{text-decoration:underline;text-underline-offset:8px}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.9rem}
+@media(prefers-reduced-motion:reduce){.playhead{animation:none;display:none}html{scroll-behavior:auto}.play{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <span class="logo">benve.mp4</span>
+    <div><a href="#trabajos">Trabajos</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></div>
+  </nav>
+
+  <header class="hero">
+    <h1>benve<span>.mp4</span></h1>
+    <p class="lead">Delfina Benvenuto. Estudiante de Producción Audiovisual y de Medios. Dirección, edición, guion y producción de cortometrajes y contenido para marcas.</p>
+
+    <div class="tl" aria-label="Línea de tiempo con mis áreas de trabajo">
+      <div class="tl-head"><span>Áreas de trabajo</span><span>00:00:00</span></div>
+      <div class="track"><b>Dirección</b><div class="lane"><button class="clip" style="left:2%;width:46%" data-i="0" aria-pressed="false">Dirección</button><button class="clip c2" style="left:56%;width:34%" data-i="0" aria-pressed="false">Cortometrajes</button></div></div>
+      <div class="track"><b>Edición</b><div class="lane"><button class="clip" style="left:10%;width:58%" data-i="1" aria-pressed="false">Edición</button><button class="clip c2" style="left:72%;width:24%" data-i="1" aria-pressed="false">Redes</button></div></div>
+      <div class="track"><b>Guion</b><div class="lane"><button class="clip" style="left:0;width:30%" data-i="2" aria-pressed="false">Guion</button><button class="clip c2" style="left:36%;width:40%" data-i="2" aria-pressed="false">Desarrollo de ideas</button></div></div>
+      <div class="track"><b>Producción</b><div class="lane"><button class="clip" style="left:18%;width:62%" data-i="3" aria-pressed="false">Producción</button></div></div>
+      <p class="info" id="info" aria-live="polite"><strong>Seleccioná un clip.</strong> Cada uno resume mi trabajo en esa área.</p>
+      <div class="playhead" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <section id="trabajos">
+    <h2>Trabajos</h2>
+    <div class="grid">
+      <a class="card" href="#contacto"><div class="frame f1"><span class="play"></span></div><h3>Título del cortometraje</h3><p>Dirección, producción y edición</p></a>
+      <a class="card" href="#contacto"><div class="frame f3"><span class="play"></span></div><h3>Contenido para Marian Saúd</h3><p>Ideación y guion para redes sociales</p></a>
+      <a class="card" href="#contacto"><div class="frame f4"><span class="play"></span></div><h3>Proyecto académico</h3><p>Producción</p></a>
+      <a class="card" href="#contacto"><div class="frame f2"><span class="play"></span></div><h3>Proyecto personal</h3><p>Guion y edición con material propio</p></a>
+    </div>
+    <p class="note">Selección de trabajos audiovisuales.</p>
+  </section>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <div class="two">
+      <div>
+        <p>Soy una persona muy creativa. Disfruto pensar ideas nuevas y llevarlas a cabo, y buscar la forma de que lo cotidiano se vuelva más divertido e interesante de ver.</p>
+        <p>Estudio Producción Audiovisual y de Medios. Mi experiencia se concentra en la dirección y la edición de cortometrajes, y también en producción. Me interesa acompañar cada pieza de principio a fin, desde la idea y el guion hasta el montaje final.</p>
+      </div>
+      <div class="job">
+        <h3>Marian Saúd</h3>
+        <p style="margin:.2rem 0 0;color:var(--muted)">Ventas y contenido para redes sociales</p>
+        <ul>
+          <li>Gestión de redes sociales.</li>
+          <li>Edición de contenido para redes sociales.</li>
+          <li>Desarrollo de ideas y guiones, que llevo a cabo junto al equipo audiovisual de la marca y, en ocasiones, también realizo yo misma.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact">
+    <h2>Trabajemos juntos</h2>
+    <a class="big" href="mailto:benvenutodelfi@gmail.com">benvenutodelfi@gmail.com</a>
+    <p class="note">Contenido audiovisual en <strong>benve.mp4</strong>.</p>
+  </section>
+
+  <footer>© Delfina Benvenuto</footer>
+</div>
+<script>
+const roles=[
+ ["Dirección","Dirección de cortometrajes: desarrollo la visión de cada pieza y coordino al equipo durante el rodaje."],
+ ["Edición","Edición de cortometrajes y de contenido para redes sociales. Es el área en la que más experiencia tengo."],
+ ["Guion","Escritura de guiones y desarrollo de ideas originales, que realizo junto a un equipo audiovisual y, en ocasiones, también por mi cuenta."],
+ ["Producción","Planificación y organización de todo lo necesario para que cada pieza pueda filmarse y finalizarse."]
+];
+const info=document.getElementById('info');
+document.querySelectorAll('.clip').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.clip').forEach(x=>x.setAttribute('aria-pressed',x.dataset.i===b.dataset.i));
+  const r=roles[b.dataset.i];
+  info.innerHTML='';
+  const s=document.createElement('strong');s.textContent=r[0]+'. ';
+  info.append(s,r[1]);
+}));
+</script>
+</body>
+</html>
